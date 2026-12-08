@@ -29,7 +29,7 @@ builds, evaluates, and improves agents tailored to it.
 Our ambition goes further: to improve not only the agents, but the way they are created. That
 is what we have spent the past 18 months building into our new **Genomic Engine**.
 
-The new framework is in private beta, by invitation — request an invitation on
+The new framework is in private beta, by invitation - request an invitation on
 [ebiose.com](https://ebiose.com/invitation). Its code is not public yet; it will be released
 here under the MIT license.
 
@@ -42,7 +42,7 @@ here under the MIT license.
   ```
 
 - **Issues and pull requests have been closed**, as they targeted `beta-0.1`, which the
-  rewrite replaces. Thank you to everyone who opened one — the ideas and problems you
+  rewrite replaces. Thank you to everyone who opened one - the ideas and problems you
   reported shaped the new design. The issue tracker will reopen with the new code.
 - **Stay in touch:** follow our progress on [ebiose.com](https://ebiose.com) and come talk to
   us on [Discord](https://discord.com/invite/WuChCBAzEw).
