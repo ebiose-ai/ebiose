@@ -15,7 +15,7 @@
 
   <i>Copyright © 2026 Ebiose AI</i>
 
-  <h1>⏳ Our next major release arrives in November 2026 ⏳</h1>
+  <h1>⏳ Ebiose is in private beta, by invitation ⏳</h1>
 
 </div>
 
@@ -29,8 +29,9 @@ agents tailored to it.
 Our ambition goes further: improve not only the agents, but the way they are created. That
 is what we have spent the past 18 months building into our new **Genomic Engine**.
 
-The new framework is in active development. Its code is not public yet. It will launch here
-in **November 2026**, under the MIT license.
+The new framework is in **private beta, by invitation**: ask for yours on
+[ebiose.com](https://ebiose.com/invitation). Its code is not public yet. It will be released
+here as open source, under the MIT license.
 
 ## While you wait
 
@@ -38,7 +39,7 @@ in **November 2026**, under the MIT license.
   `git clone --branch beta-0.1 https://github.com/ebiose-ai/ebiose.git`
 - **Issues and pull requests have been closed.** They targeted the beta code, which the
   rewrite replaces. Thank you to everyone who sent one: the ideas and problems you reported
-  have fed the new design. The issue tracker reopens with the new code in November.
+  have fed the new design. The issue tracker reopens with the new code.
 - **Follow the work** on [ebiose.com](https://ebiose.com) and come talk to us on
   [Discord](https://discord.com/invite/WuChCBAzEw).
 
